@@ -1,0 +1,9 @@
+bin/
+obj/
+output/
+.env
+.DS_Store
+
+# Personal data: your profile, résumés and images
+data/*
+!data/profile.example.md

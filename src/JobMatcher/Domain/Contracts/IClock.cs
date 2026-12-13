@@ -1,0 +1,6 @@
+namespace JobMatcher.Domain.Contracts;
+
+public interface IClock
+{
+    DateTimeOffset UtcNow { get; }
+}
